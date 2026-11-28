@@ -1,0 +1,7 @@
+spring.application.name=PRODUCT-SERVICE
+
+server.port=8081
+
+eureka.instance.instance-id=${spring.application.name}:${server.port}
+
+management.endpoints.web.exposure.include=health,info
